@@ -2641,7 +2641,7 @@
  * For more details see https://marlinfw.org/docs/features/probe_temp_compensation.html
  */
 //#define PTC_PROBE    // Compensate based on probe temperature
-//#define PTC_BED      // Compensate based on bed temperature
+#define PTC_BED      // Compensate based on bed temperature
 //#define PTC_HOTEND   // Compensate based on hotend temperature
 
 #if ANY(PTC_PROBE, PTC_BED, PTC_HOTEND)
@@ -2663,10 +2663,11 @@
 
   #if ENABLED(PTC_BED)
     // Bed temperature calibration builds a similar table.
-    #define PTC_BED_START     60    // (°C)
-    #define PTC_BED_RES        5    // (°C)
-    #define PTC_BED_COUNT     10
-    #define PTC_BED_ZOFFS     { 0 } // (µm) Z adjustments per sample
+    // Initial values estimated from measured drift: +250µm at 70°C, +1250µm at 110°C. Refine with M871 B.
+    #define PTC_BED_START     30    // (°C)
+    #define PTC_BED_RES       10    // (°C)
+    #define PTC_BED_COUNT      8
+    #define PTC_BED_ZOFFS     { 100, 150, 200, 250, 500, 750, 1000, 1250 } // (µm) Z adjustments per sample
   #endif
 
   #if ENABLED(PTC_HOTEND)
