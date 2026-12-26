@@ -1,0 +1,214 @@
+Connecting...
+start
+Printer is now online.
+Marlin 2.1.2
+echo: Last Updated: 2022-12-17 | Author: Serge Solntsev
+echo: Compiled: Apr 24 2023
+echo: Free Memory: 3097  PlannerBufferBytes: 1344
+echo:V87 stored settings retrieved (633 bytes; crc 15507)
+echo:SD card ok
+>>>MM503
+SENDING:MM503
+echo:Unknown command: "MM503"
+>>>M503
+SENDING:M503
+echo:; Linear Units:
+echo:  G21 ; (mm)
+echo:; Temperature Units:
+echo:  M149 C ; Units in Celsius
+echo:; Filament settings (Disabled):
+echo:  M200 S0 D1.75
+echo:; Steps per unit:
+echo:  M92 X100.50 Y100.50 Z1600.00 E140.00
+echo:; Max feedrates (units/s):
+echo:  M203 X500.00 Y500.00 Z2.25 E45.00
+echo:; Max Acceleration (units/s2):
+echo:  M201 X3000.00 Y3000.00 Z100.00 E10000.00
+echo:; Acceleration (units/s2) (P<print-accel> R<retract-accel> T<travel-accel>):
+echo:  M204 P3000.00 R3000.00 T3000.00
+echo:; Advanced (B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> J<junc_dev>):
+echo:  M205 B20000.00 S0.00 T0.00 J0.01
+echo:; Home offset:
+echo:  M206 X0.00 Y0.00 Z0.00
+echo:; Auto Bed Leveling:
+echo:  M420 S0 Z10.00 ; Leveling OFF
+echo:  G29 W I0 J0 Z-0.31187
+echo:  G29 W I1 J0 Z-0.12375
+echo:  G29 W I2 J0 Z-0.22937
+echo:  G29 W I0 J1 Z-0.04688
+echo:  G29 W I1 J1 Z0.08500
+echo:  G29 W I2 J1 Z-0.02562
+echo:  G29 W I0 J2 Z0.06500
+echo:  G29 W I1 J2 Z0.23062
+echo:  G29 W I2 J2 Z0.00062
+echo:; Material heatup parameters:
+echo:  M145 S0 H180.00 B70.00 F0
+echo:  M145 S1 H240.00 B110.00 F0
+echo:; Hotend PID:
+echo:  M301 P41.92 I5.56 D79.00
+echo:; Bed PID:
+echo:  M304 P471.44 I91.35 D608.28
+echo:; Z-Probe Offset:
+echo:  M851 X21.00 Y10.00 Z-0.35 ; (mm)
+echo:; Linear Advance:
+echo:  M900 K0.22
+>>>M501
+SENDING:M501
+echo:V87 stored settings retrieved (633 bytes; crc 15507)
+echo:; Linear Units:
+echo:  G21 ; (mm)
+echo:; Temperature Units:
+echo:  M149 C ; Units in Celsius
+echo:; Filament settings (Disabled):
+echo:  M200 S0 D1.75
+echo:; Steps per unit:
+echo:  M92 X100.50 Y100.50 Z1600.00 E140.00
+echo:; Max feedrates (units/s):
+echo:  M203 X500.00 Y500.00 Z2.25 E45.00
+echo:; Max Acceleration (units/s2):
+echo:  M201 X3000.00 Y3000.00 Z100.00 E10000.00
+echo:; Acceleration (units/s2) (P<print-accel> R<retract-accel> T<travel-accel>):
+echo:  M204 P3000.00 R3000.00 T3000.00
+echo:; Advanced (B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> J<junc_dev>):
+echo:  M205 B20000.00 S0.00 T0.00 J0.01
+echo:; Home offset:
+echo:  M206 X0.00 Y0.00 Z0.00
+echo:; Auto Bed Leveling:
+echo:  M420 S0 Z10.00 ; Leveling OFF
+echo:  G29 W I0 J0 Z-0.31187
+echo:  G29 W I1 J0 Z-0.12375
+echo:  G29 W I2 J0 Z-0.22937
+echo:  G29 W I0 J1 Z-0.04688
+echo:  G29 W I1 J1 Z0.08500
+echo:  G29 W I2 J1 Z-0.02562
+echo:  G29 W I0 J2 Z0.06500
+echo:  G29 W I1 J2 Z0.23062
+echo:  G29 W I2 J2 Z0.00062
+echo:; Material heatup parameters:
+echo:  M145 S0 H180.00 B70.00 F0
+echo:  M145 S1 H240.00 B110.00 F0
+echo:; Hotend PID:
+echo:  M301 P41.92 I5.56 D79.00
+echo:; Bed PID:
+echo:  M304 P471.44 I91.35 D608.28
+echo:; Z-Probe Offset:
+echo:  M851 X21.00 Y10.00 Z-0.35 ; (mm)
+echo:; Linear Advance:
+echo:  M900 K0.22
+>>>M503
+SENDING:M503
+echo:; Linear Units:
+echo:  G21 ; (mm)
+echo:; Temperature Units:
+echo:  M149 C ; Units in Celsius
+echo:; Filament settings (Disabled):
+echo:  M200 S0 D1.75
+echo:; Steps per unit:
+echo:  M92 X100.50 Y100.50 Z1600.00 E140.00
+echo:; Max feedrates (units/s):
+echo:  M203 X500.00 Y500.00 Z2.25 E45.00
+echo:; Max Acceleration (units/s2):
+echo:  M201 X3000.00 Y3000.00 Z100.00 E10000.00
+echo:; Acceleration (units/s2) (P<print-accel> R<retract-accel> T<travel-accel>):
+echo:  M204 P3000.00 R3000.00 T3000.00
+echo:; Advanced (B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> J<junc_dev>):
+echo:  M205 B20000.00 S0.00 T0.00 J0.01
+echo:; Home offset:
+echo:  M206 X0.00 Y0.00 Z0.00
+echo:; Auto Bed Leveling:
+echo:  M420 S0 Z10.00 ; Leveling OFF
+echo:  G29 W I0 J0 Z-0.31187
+echo:  G29 W I1 J0 Z-0.12375
+echo:  G29 W I2 J0 Z-0.22937
+echo:  G29 W I0 J1 Z-0.04688
+echo:  G29 W I1 J1 Z0.08500
+echo:  G29 W I2 J1 Z-0.02562
+echo:  G29 W I0 J2 Z0.06500
+echo:  G29 W I1 J2 Z0.23062
+echo:  G29 W I2 J2 Z0.00062
+echo:; Material heatup parameters:
+echo:  M145 S0 H180.00 B70.00 F0
+echo:  M145 S1 H240.00 B110.00 F0
+echo:; Hotend PID:
+echo:  M301 P41.92 I5.56 D79.00
+echo:; Bed PID:
+echo:  M304 P471.44 I91.35 D608.28
+echo:; Z-Probe Offset:
+echo:  M851 X21.00 Y10.00 Z-0.35 ; (mm)
+echo:; Linear Advance:
+echo:  M900 K0.22
+echo:SD card released
+Disconnected.
+Connecting...
+start
+Printer is now online.
+Marlin 2.1.3
+echo: Last Updated: 2026-11-26 | Author: Serge Solntsev
+echo: Compiled: Dec 26 2026 21:45:29
+echo: Free Memory: 3043  PlannerBufferBytes: 1472
+//action:notification 3D Printer Ready.
+echo:V91 stored settings retrieved (617 bytes; crc 4568)
+//action:notification Stored settings retrieved
+//action:prompt_end
+>>>M503
+SENDING:M503
+echo:; Linear Units:
+echo:  G21 ; (mm)
+echo:; Auto Temp Control:
+echo:  M104 S210 B250 F0.10
+echo:; Temperature Units:
+echo:  M149 C ; Units in Celsius
+echo:; Filament settings (Disabled):
+echo:  M200 S0 D1.75
+echo:; Steps per unit:
+echo:  M92 X100.50 Y100.50 Z1600.00 E140.00
+echo:; Max feedrates (units/s):
+echo:  M203 X500.00 Y500.00 Z2.25 E45.00
+echo:; Max Acceleration (units/s2):
+echo:  M201 X3000.00 Y3000.00 Z100.00 E10000.00
+echo:; Acceleration (units/s2) (P<print-accel> R<retract-accel> T<travel-accel>):
+echo:  M204 P3000.00 R3000.00 T3000.00
+echo:; Advanced (B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> J<junc_dev>):
+echo:  M205 B20000 S0.00 T0.00 J0.01
+echo:; Home offset:
+echo:  M206 X0.00 Y0.00 Z0.00
+echo:; Auto Bed Leveling:
+echo:  M420 S0 Z10.00 ; Leveling OFF
+echo:; Material heatup parameters:
+echo:  M145 S0 H180.00 B70.00 F0
+echo:  M145 S1 H240.00 B110.00 F0
+echo:; Hotend PID:
+echo:  M301 P41.92 I5.56 D79.00
+echo:; Bed PID:
+echo:  M304 P471.44 I91.35 D608.28
+echo:; Z-Probe Offset:
+echo:  M851 X21.00 Y10.00 Z-0.35 ; (mm)
+echo:; Linear Advance:
+echo:  M900 K0.22
+>>>M420 V
+SENDING:M420 V
+echo:Invalid mesh.
+echo:Bed Leveling OFF
+echo:Fade Height 10.0
+Disconnected.
+Connecting...
+start
+Printer is now online.
+Marlin 2.1.3
+echo: Last Updated: 2026-11-26 | Author: Serge Solntsev
+echo: Compiled: Dec 26 2026 21:45:29
+echo: Free Memory: 3043  PlannerBufferBytes: 1472
+//action:notification 3D Printer Ready.
+echo:V91 stored settings retrieved (617 bytes; crc 60108)
+//action:notification Stored settings retrieved
+//action:prompt_end
+echo:SD card ok
+>>>M420 V
+SENDING:M420 V
+Bilinear Leveling Grid:
+      0      1      2
+ 0 -0.130 -0.013 -0.070
+ 1 -0.065 -0.007 -0.119
+ 2 +0.010 +0.025 -0.156
+echo:Bed Leveling OFF
+echo:Fade Height 10.00
