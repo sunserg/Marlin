@@ -2640,8 +2640,8 @@
  * Use M871 to set temperature/offset values manually.
  * For more details see https://marlinfw.org/docs/features/probe_temp_compensation.html
  */
-//#define PTC_PROBE    // Compensate based on probe temperature
-#define PTC_BED      // Compensate based on bed temperature
+#define PTC_PROBE    // Compensate based on probe temperature (thermistor on probe, RAMPS T1)
+//#define PTC_BED      // Compensate based on bed temperature
 //#define PTC_HOTEND   // Compensate based on hotend temperature
 
 #if ANY(PTC_PROBE, PTC_BED, PTC_HOTEND)
@@ -2657,8 +2657,8 @@
     // (e.g., 30), in steps of PTC_PROBE_RES (e.g., 5) with PTC_PROBE_COUNT (e.g., 10) samples.
     #define PTC_PROBE_START   30    // (°C)
     #define PTC_PROBE_RES      5    // (°C)
-    #define PTC_PROBE_COUNT   10
-    #define PTC_PROBE_ZOFFS   { 0 } // (µm) Z adjustments per sample
+    #define PTC_PROBE_COUNT   12    // 35..90°C
+    #define PTC_PROBE_ZOFFS   { 0 } // (µm) Z adjustments per sample. Calibrate with M871 P.
   #endif
 
   #if ENABLED(PTC_BED)
@@ -2678,8 +2678,8 @@
     #define PTC_HOTEND_ZOFFS  { 0 } // (µm) Z adjustments per sample
   #endif
 
-  // G76 options
-  #if ALL(PTC_PROBE, PTC_BED)
+  // G76 options (PARK/PROBE_POS are also required by SanityCheck with only PTC_PROBE)
+  #if ENABLED(PTC_PROBE)
     // Park position to wait for probe cooldown
     #define PTC_PARK_POS   { 0, 0, 100 }
 
