@@ -2655,9 +2655,9 @@
   #if ENABLED(PTC_PROBE)
     // Probe temperature calibration generates a table of values starting at PTC_PROBE_START
     // (e.g., 30), in steps of PTC_PROBE_RES (e.g., 5) with PTC_PROBE_COUNT (e.g., 10) samples.
-    #define PTC_PROBE_START   30    // (°C)
+    #define PTC_PROBE_START   20    // (°C)
     #define PTC_PROBE_RES      5    // (°C)
-    #define PTC_PROBE_COUNT   12    // 35..90°C
+    #define PTC_PROBE_COUNT    8    // 25..60°C
     #define PTC_PROBE_ZOFFS   { 0 } // (µm) Z adjustments per sample. Calibrate with M871 P.
   #endif
 
