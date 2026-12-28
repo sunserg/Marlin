@@ -2658,7 +2658,7 @@
     #define PTC_PROBE_START   20    // (°C)
     #define PTC_PROBE_RES      5    // (°C)
     #define PTC_PROBE_COUNT    8    // 25..60°C
-    #define PTC_PROBE_ZOFFS   { 0 } // (µm) Z adjustments per sample. Calibrate with M871 P.
+    #define PTC_PROBE_ZOFFS   { 100, 200, 300, 400, 500, 600, 700, 800 } // (µm) Z adjustments per sample. Calibrate with M871 P.
   #endif
 
   #if ENABLED(PTC_BED)
